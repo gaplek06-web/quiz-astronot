@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz Astronot Perkalian</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Quiz Perkalian Astronot 🚀</h1>
+<button id="mulaiBtn">🎮 Mulai Quiz</button>
+
+<div id="gameArea" style="display:none;">
+  <div class="giliran">Giliran: <span id="giliran">Grup 1</span></div>
+
+  <div class="timer">
+    Waktu tersisa: <span id="waktu">10</span> detik
+    <div class="bar-waktu" id="barWaktu"></div>
+  </div>
+
+  <div class="pertanyaan" id="pertanyaan"></div>
+
+  <div class="jawaban">
+    <button onclick="cekJawaban(0)">Jawaban 1</button>
+    <button onclick="cekJawaban(1)">Jawaban 2</button>
+    <button onclick="cekJawaban(2)">Jawaban 3</button>
+    <button onclick="cekJawaban(3)">Jawaban 4</button>
+  </div>
+
+  <div class="skor-race">
+    <div class="race-track" id="raceTrack">
+      <div class="planet" id="planet1">🪐</div>
+      <div class="planet" id="planet2">🌕</div>
+      <div class="planet" id="planet3">🌟</div>
+      <div class="astronaut" id="astronaut1">👩‍🚀<span class="score" id="score1">0</span></div>
+      <div class="astronaut" id="astronaut2">👨‍🚀<span class="score" id="score2">0</span></div>
+      <div class="astronaut" id="astronaut3">🚀‍<span class="score" id="score3">0</span></div>
+      <div id="particles"></div>
+    </div>
+  </div>
+
+  <div id="pemenang" class="pemenang"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
